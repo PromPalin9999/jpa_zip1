@@ -1,3 +1,18 @@
 spring:
   application:
     name: jpa_zip1
+  output:
+    ansi:
+      enabled: always
+  datasource:
+    url: jdbc:mysql://localhost:3307/student_db
+    username: root
+    password: student123s
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  web:
+    error:
+      include-message: always
+      include-binding-errors: always
